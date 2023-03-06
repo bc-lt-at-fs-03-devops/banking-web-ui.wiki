@@ -23,6 +23,8 @@
 - [Git](https://git-scm.com/download/linux)
 - [Docker Engine](https://docs.docker.com/engine/install/ubuntu/) (Docker Desktop optional)
 - Preguntar a Caleb si poner algo sobre la api
+
+<!---
 # Database
 
 SQLite is a lightweight, open-source, self-contained, and serverless relational database management system. It is widely used in applications that require a local data store and do not need the full functionality of a client-server database management system.
@@ -30,7 +32,7 @@ SQLite is a lightweight, open-source, self-contained, and serverless relational 
 ## Getting Started
 
 To get started with SQLite, you can download the latest version from the [official website](https://www.sqlite.org/download.html).
-
+-->
 
 # Steps
 
