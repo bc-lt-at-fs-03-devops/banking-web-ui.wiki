@@ -8,9 +8,7 @@
 [1. Clone repository](#clonerepo)  
 [2. Create virtual environment ](#createvirtualenv)  
 [3. Install requirements ](#installrequirements)  
-[4. Run api](#runapi)  
-[5. Run test](#runtest)  
-[6. Create report](#createreport)  
+[4. Run main](#runmain)  
 
 # Requeriments
 ### Windows
@@ -97,26 +95,12 @@ To get started with SQLite, you can download the latest version from the [offici
 
 3. **Install requirements**
    ```console
-   pip install -r requirements_api.txt
+   pip install -r requirements.txt
    ```
 
-<a name="runapi"/>
+<a name="runmain"/>
 
-4. **Run api.py**
+4. **Run main.py**
    ```console
-   python .\bank_api\api.py
-   ```
-
-<a name="runtest"/>
-
-5. **Run tests and coverage report**
-   ```console
-   coverage run -m pytest
-   ```
-
-<a name="createreport"/>
-
-6. **Create html report**
-   ```console
-   coverage html
+   python main.py
    ```
