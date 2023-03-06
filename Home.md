@@ -2,7 +2,7 @@
 [Requirements ](#requiremets)  
 [ - Windows ](#windows)  
 [ - Linux ](#linux)     
-[ - Database](#Database)
+[ - UI web](#Database)
 
 [Steps ](#steps)   
 [1. Clone repository](#clonerepo)  
