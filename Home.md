@@ -18,13 +18,13 @@
 - [Python 3.11](https://www.python.org/downloads/release/python-3112/)
 - [Git](https://git-scm.com/download/win)
 - [Docker Desktop](https://docs.docker.com/desktop/install/windows-install/)
-- [Postman](https://www.postman.com/downloads/)
+- Preguntar a Caleb si poner algo sobre la api
 
 ### Linux
 - Python 3.11
 - [Git](https://git-scm.com/download/linux)
 - [Docker Engine](https://docs.docker.com/engine/install/ubuntu/) (Docker Desktop optional)
-- [Postman](https://www.postman.com/downloads/)
+- Preguntar a Caleb si poner algo sobre la api
 # Database
 
 SQLite is a lightweight, open-source, self-contained, and serverless relational database management system. It is widely used in applications that require a local data store and do not need the full functionality of a client-server database management system.
