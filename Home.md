@@ -24,6 +24,9 @@
 - [Docker Engine](https://docs.docker.com/engine/install/ubuntu/) (Docker Desktop optional)
 - Preguntar a Caleb si poner algo sobre la api
 
+### Banking API
+In order to have this project running, it is essential to mount and built the project [Banking API](https://github.com/bc-lt-at-fs-03-devops/banking-api.git).
+- [Setup Banking API](https://github.com/bc-lt-at-fs-03-devops/banking-api/wiki/Setup)
 <!---
 # Database
 
