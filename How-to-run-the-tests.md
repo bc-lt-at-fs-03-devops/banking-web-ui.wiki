@@ -10,7 +10,7 @@
 [3. Install requirements ](#installrequirements)  
 [4. Remove new_us.txt](#fileremoved)  
 [5. Warning](#warning)  
-[6. Auto register users](#autoreg)
+[6. Auto register users](#autoreg)  
 [7. Run main](#runmain)  
 
 # Requeriments
