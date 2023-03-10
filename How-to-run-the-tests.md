@@ -8,6 +8,7 @@
 [1. Clone repository](#clonerepo)  
 [2. Create virtual environment ](#createvirtualenv)  
 [3. Install requirements ](#installrequirements)  
+[4. Remove new_us.txt](#fileremoved)
 [4. Run main](#runmain)  
 
 # Requeriments
@@ -91,8 +92,9 @@ In order to run the unit-test, it is essential to mount and built the project [B
    ```console
    pip install -r requirements.txt
    ```
+<a name="fileremoved"/>
 
-4. ** Check that the file new_us.txt is removed **
+4. **Check that the file new_us.txt is removed**
    ```console
    rm -rf data/new_us.txt
    ```
