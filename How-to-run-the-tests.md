@@ -9,7 +9,7 @@
 [2. Create virtual environment ](#createvirtualenv)  
 [3. Install requirements ](#installrequirements)  
 [4. Remove new_us.txt](#fileremoved)
-[4. Run main](#runmain)  
+[5. Run main](#runmain)  
 
 # Requeriments
 ### Windows
