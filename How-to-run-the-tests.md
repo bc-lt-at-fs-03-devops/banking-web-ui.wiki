@@ -92,9 +92,14 @@ In order to run the unit-test, it is essential to mount and built the project [B
    pip install -r requirements.txt
    ```
 
+4. ** Check that the file new_us.txt is removed **
+   ```console
+   rm -rf data/new_us.txt
+   ```
+
 <a name="runmain"/>
 
-4. **Run main.py**
+5. **Run Coverage**
    ```console
-   python main.py
+   coverage run -m pytest
    ```
