@@ -8,8 +8,10 @@
 [1. Clone repository](#clonerepo)  
 [2. Create virtual environment ](#createvirtualenv)  
 [3. Install requirements ](#installrequirements)  
-[4. Remove new_us.txt](#fileremoved)
-[5. Run main](#runmain)  
+[4. Remove new_us.txt](#fileremoved)  
+[5. Warning](#warning)  
+[6. Auto register users](#autoreg)
+[7. Run main](#runmain)  
 
 # Requeriments
 ### Windows
@@ -99,9 +101,20 @@ In order to run the unit-test, it is essential to mount and built the project [B
    rm -rf data/new_us.txt
    ```
 
+<a name="warning"/>
+
+5. **Warning** at this point the API is needed to be ON.
+
+<a name="autoreg"/>
+
+6. **Run the auto upload users**
+   ```console
+   python utils/auto_reg.py
+   ```
+
 <a name="runmain"/>
 
-5. **Run Coverage**
+7. **Run Coverage**
    ```console
    coverage run -m pytest
    ```
