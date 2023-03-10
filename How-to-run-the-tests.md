@@ -18,12 +18,10 @@
 - [winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/#install-winget)
 - [Python 3.11](https://www.python.org/downloads/release/python-3112/)
 - [Git](https://git-scm.com/download/win)
-- [Docker Desktop](https://docs.docker.com/desktop/install/windows-install/)
 
 ### Linux
 - Python 3.11
 - [Git](https://git-scm.com/download/linux)
-- [Docker Engine](https://docs.docker.com/engine/install/ubuntu/) (Docker Desktop optional)
 
 ### Banking API
 In order to run the unit-test, it is essential to mount and built the project [Banking API](https://github.com/bc-lt-at-fs-03-devops/banking-api.git).
